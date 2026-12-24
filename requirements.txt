@@ -1,0 +1,13 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+streamlit>=1.40
+numpy
+opencv-python-headless
+Pillow
+requests
+plotly
+fpdf2
+streamlit-image-coordinates
+torch
+torchvision
+timm
+mobile-sam @ git+https://github.com/ChaoningZhang/MobileSAM.git

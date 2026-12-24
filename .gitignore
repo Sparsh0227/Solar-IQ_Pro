@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+.env
+*.pkl
+*.log
+.DS_Store
+venv/
+.venv/
+
+# Model weights are downloaded automatically on first run
+models/
