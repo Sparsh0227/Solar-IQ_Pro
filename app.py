@@ -24,9 +24,9 @@ from solariq.vision import (RoofSegmenter, analyze_roof, gsd_from_zoom, render_l
 
 ROOT = Path(__file__).resolve().parent
 SAMPLES = {
-    "CV Raman building, LNCT Bhopal": ("CV Raman.png", (340, 330)),
-    "IT building, LNCT Bhopal": ("IT BUILDING LNCT.png", (400, 75)),
-    "Hostel block, LNCT Bhopal": ("Hostel LNCT.png", (380, 100)),
+    "CV Raman building": ("CV Raman.png", (340, 330)),
+    "IT building": ("IT BUILDING.png", (400, 75)),
+    "Hostel block": ("Hostel.png", (380, 100)),
 }
 SAMPLE_GSD = 0.045  # m/px, calibrated from standard 1,000 L water tanks (~1.1 m across)
 

@@ -29,7 +29,7 @@ The test suite (<code>tests/test_core.py</code>) checks the pipeline against syn
 - Setback and scale calibration (known roof length) reproduce the expected areas within 4%.
 - Panel packing, PVGIS parsing and the financial model are checked against hand-calculated results.
 
-On real images the biggest source of error is the **scale**. A measured roof length gives the most reliable numbers. Images should be straight down (nadir). The sample LNCT images use a scale estimated from the size of standard 1,000 L water tanks (~1.1 m across).
+On real images the biggest source of error is the **scale**. A measured roof length gives the most reliable numbers. Images should be straight down (nadir). The sample images use a scale estimated from the size of standard 1,000 L water tanks (~1.1 m across).
 
 ## What changed in v2
 
