@@ -412,7 +412,7 @@ This is a screening tool, not a design or a quote. Confirm everything with a qua
 """)
 
 st.markdown("""
-<div class="footer">Built by <b>Parshvi Goyal</b> ·
-<a href="https://github.com/parshvigoyal/solarIQ-pro-by-parshvi">GitHub</a> ·
-<a href="https://parshvigoyal.github.io/parshvi-portfolio/">Portfolio</a></div>
+<div class="footer">Built by <b>Sparsh Jain</b> ·
+<a href="https://github.com/Sparsh0227/Solar-IQ_Pro">GitHub</a> ·
+<a href="https://sparsh0227.github.io/Portfolio/">Portfolio</a></div>
 """, unsafe_allow_html=True)

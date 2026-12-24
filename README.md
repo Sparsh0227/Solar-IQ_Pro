@@ -41,17 +41,6 @@ The first version merged every segment SAM found (ground, trees, roads) into the
 - A new interface with click-to-select, interactive charts, recommendations and a PDF report.
 - Unit tests. Unused modules (GPT-2, dummy analysers) removed.
 
-## Run locally
-
-```bash
-git clone https://github.com/parshvigoyal/solarIQ-pro-by-parshvi.git
-cd solarIQ-pro-by-parshvi
-pip install -r requirements.txt
-streamlit run app.py
-```
-
-The MobileSAM weights (40 MB) download automatically the first time the app starts. Run the tests with <code>pip install pytest && pytest -q</code>.
-
 ## Project structure
 
 ```
